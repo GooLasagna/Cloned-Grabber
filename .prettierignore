@@ -1,0 +1,16 @@
+node_modules
+dist
+build
+.next
+.venv
+*.lock
+*.lockb
+bun.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.env*
+.git
+.gitignore
+.DS_Store
+coverage
