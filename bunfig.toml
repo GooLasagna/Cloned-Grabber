@@ -1,0 +1,10 @@
+[install]
+registry = "https://registry.npmjs.org/"
+save = true
+
+[build]
+target = "browser"
+format = "esm"
+
+[test]
+preload = []
